@@ -1,0 +1,17 @@
+# Build output
+windows/out/
+build/
+mac/.build/
+mac/.swiftpm/
+*.app/
+*.zip
+*.log
+
+# Downloaded third-party files (whisper.cpp, the speech model, ffmpeg), pinned by SHA-256
+vendor/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
